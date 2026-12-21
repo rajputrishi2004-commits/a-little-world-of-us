@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#fff0f5">
+
+    <title>A Little World of Us 💗</title>
+
+    <!-- Connecting CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="nav">
+        <a href="#gallery">Memories</a>
+        <a href="#letters">Letters</a>
+        <a href="#timeline">Our story</a>
+        <a href="#reasons">Reasons</a>
+        <a href="#game">Play</a>
+        <a href="#surprise">Surprise</a>
+    </nav>
+
+
+    <!-- WELCOME / HERO SECTION -->
+    <header class="hero">
+
+        <span class="float f1">🌷</span>
+        <span class="float f2">💗</span>
+        <span class="float f3">🦋</span>
+
+        <div class="hero-inner">
+
+            <div class="eyebrow">
+                A tiny corner of the internet, made with love
+            </div>
+
+            <h1>
+                A Little<br>
+                World of Us
+            </h1>
+
+            <p>
+                For the little moments, the silly smiles,
+                the long talks, and all the beautiful things
+                that make <em>us</em>.
+            </p>
+
+            <a class="pill" href="#gallery"
+               style="text-decoration:none">
+                Come on in ♡
+            </a>
+
+            <div class="tiny">
+                Made with a whole lot of love ✨
+            </div>
+
+        </div>
+    </header>
+
+
+    
+<!-- MEMORY GALLERY -->
+<section id="gallery">
+
+    <div class="section-kicker">
+        little snapshots, big feelings
+    </div>
+
+    <h2 class="section-title">
+        Our Memory Garden 📸
+    </h2>
+
+    <p class="intro">
+        A few favourite moments in one place.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <div class="photo">
+                <img src="pictures/image1.jpeg" alt="Our first date photo">
+            </div>
+            <p class="caption">
+                A moment I want to keep forever.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="photo">
+                <img src="pictures/image2.jpeg" alt="Our silly selfie">
+            </div>
+            <p class="caption">
+                My favourite kind of chaos.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="photo">
+                <img src="pictures/image3.jpeg" alt="Our outing">
+            </div>
+            <p class="caption">
+                Anywhere is lovely with you.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="photo">
+                <img src="pictures/image4.jpeg" alt="Our candid photo">
+            </div>
+            <p class="caption">
+                Just you being you.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- LOVE LETTERS -->
+    <section id="letters">
+
+        <div class="section-kicker">
+            words from my heart
+        </div>
+
+        <h2 class="section-title">
+            Little Love Letters 💌
+        </h2>
+
+        <p class="intro">
+            Even when I can't hold your hand, I hope these words make you feel my love.♡
+        </p>
+
+        <div class="grid">
+
+            <article class="note">
+                <h3>To My Favourite Human ♡</h3>
+
+                You make ordinary days feel extraordinary.
+                I don't know how you do it,
+                but even the smallest moments become my 
+                favourite memories when you're around.
+            </article>
+
+            <article class="note">
+                <h3>The Little Things</h3>
+
+                It's not just the big moments I love. 
+                It's your random talks, your excitement, your smile, 
+                our walks, momos, Maggi and all the silly little things. 
+                Somehow, everything feels better with you.
+            </article>
+
+            <article class="note">
+                <h3>A Little Forever</h3>
+
+                I don't know everything about our future, 
+                but I know I want to make beautiful memories with you. 
+                More dates, more laughter, more adventures 
+                and countless little moments together.
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- RELATIONSHIP TIMELINE -->
+    <section id="timeline">
+
+        <div class="section-kicker">
+            our story, one little chapter at a time
+        </div>
+
+        <h2 class="section-title">
+            The Us Timeline 🕰️
+        </h2>
+
+        <p class="intro">
+            Edit these moments with your real dates
+            and memories. The best stories are made
+            of tiny details.
+        </p>
+
+        <div class="timeline">
+
+            <div class="moment">
+                <strong>♡ The beginning</strong>
+                <input placeholder="Add the date you first met">
+                <input placeholder="What do you remember about that day?">
+            </div>
+
+            <div class="moment">
+                <strong>♡ A favourite memory</strong>
+                <input placeholder="Add a date or milestone">
+                <input placeholder="Describe the moment">
+            </div>
+
+            <div class="moment">
+                <strong>♡ A day that made you smile</strong>
+                <input placeholder="Add a date">
+                <input placeholder="What happened?">
+            </div>
+
+            <div class="moment">
+                <strong>♡ To be continued...</strong>
+                <input placeholder="Our next adventure">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- 100 REASONS -->
+    <section id="reasons">
+
+        <div class="section-kicker">
+            a hundred little things
+        </div>
+
+        <h2 class="section-title">
+            Reasons I Adore You 💞
+        </h2>
+
+        <p class="intro">
+            A little counter of appreciation.
+        </p>
+
+        <div class="reasonbox">
+
+            <div class="reasonnum" id="reasonNum">
+                REASON 1 OF 100
+            </div>
+
+            <div class="reason" id="reasonText">
+                Your smile can make an ordinary day feel special.
+            </div>
+
+            <button class="action" onclick="nextReason()">
+                Another reason ♡
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- RELATIONSHIP QUIZ -->
+    <section id="game">
+
+        <div class="section-kicker">
+            a tiny relationship quiz
+        </div>
+
+        <h2 class="section-title">
+            A Little Us Quiz 🎮
+        </h2>
+
+        <div class="card"
+             style="max-width:650px;margin:auto">
+
+            <p class="game-question" id="question">
+                What's a perfect little date idea for us?
+            </p>
+
+            <div class="answers" id="answers"></div>
+
+            <p id="gameResult"
+               style="text-align:center;min-height:25px;color:#b4567c">
+            </p>
+
+            <div style="text-align:center">
+                <button class="action alt" onclick="nextQuestion()">
+                    Next question →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL SURPRISE -->
+    <section id="surprise">
+
+        <div class="section-kicker">
+            one last little thing
+        </div>
+
+        <h2 class="section-title">
+            A Surprise for You 🎁
+        </h2>
+
+        <div class="surprise">
+
+            <div style="font-size:38px">
+                💗 🌷 💗
+            </div>
+
+            <p style="font-size:22px;line-height:1.5">
+                I could fill a thousand pages with our memories,
+                but my favourite part will always be making
+                new ones with you.
+            </p>
+
+            <button class="action"
+                    onclick="document.getElementById('finalMessage').classList.toggle('hidden')">
+                Tap for your surprise ✨
+            </button>
+
+            <p id="finalMessage"
+               class="hidden"
+               style="font-size:24px;line-height:1.5">
+
+                PIPPO, will you keep making this
+                little world more beautiful with me? 🥹❤️
+
+                <br>
+
+                <small>— With love, always.</small>
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        Made with love, for my favourite person. ♡
+                  -Rishi
+    </footer>
+
+
+    <!-- MUSIC BUTTON -->
+    <button class="music"
+            id="musicBtn"
+            onclick="toggleMusic()">
+
+        ♫ Play our music
+
+    </button>
+
+
+    <!-- Connecting JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
