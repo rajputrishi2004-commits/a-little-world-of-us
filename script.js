@@ -87,7 +87,7 @@ renderQ();
 // BACKGROUND MUSIC
 
 const audio = new Audio(
-    "./music/Yeh Fitoor Mera - Arijit Singh Vocals Only - Yeh Fitoor Mera - Arijit Singh Vocals Only (128 kbps).mp3"
+    "music.mp3"
 );
 
 audio.loop = true;
